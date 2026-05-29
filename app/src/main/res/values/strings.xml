@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Zakat Gold Calculator</string>
+
+    <string name="hint_weight">Gold Weight (gram)</string>
+    <string name="hint_price">Gold Price (RM)</string>
+    <string name="btn_calculate">CALCULATE</string>
+    <string name="label_gold_type">Gold Type:</string>
+    <string name="type_keep">Keep</string>
+    <string name="type_wear">Wear</string>
+    <string name="result_default">Result will be shown here</string>
+    <string name="default_zakat">RM 0.00</string>
+
+    <string name="menu_about">About</string>
+    <string name="menu_share">Share</string>
+
+    <string name="error_fill_fields">Please fill all fields</string>
+    <string name="error_invalid_input">Invalid input. Please enter valid numbers.</string>
+    <string name="share_text">Check out my Zakat Gold Calculator app! Secure your rewards by calculating correctly.</string>
+
+    <string name="sub_title_main">Calculate your gold zakat easily</string>
+    <string name="label_enter_details">Enter Details</string>
+    <string name="label_calculation_result">Calculation Result</string>
+    <string name="label_nisab_info">Nisab: Keep 85g | Wear 200g</string>
+
+    <string name="result_total_value">Total Value: RM %.2f</string>
+    <string name="result_zakat_payable">Zakat Payable: RM %.2f</string>
+    <string name="result_weight_after">Weight After Nisab: %.2f g</string>
+    <string name="result_total_zakat">Total Zakat (2.5%%): RM %.2f</string>
+
+    <string name="title_version">Version 1.0</string>
+    <string name="app_description">Zakat Gold Calculator is a simple mobile application designed to help users estimate zakat for gold based on Islamic guidelines.\n\nThis app allows users to input gold weight, select the type of gold (keep or wear), and enter the current gold price to calculate the zakat payable accurately.\n\nIt applies the nisab values (85g for keep and 200g for wear) and calculates zakat at 2.5% of the eligible amount.</string>
+
+    <string name="label_developer_info">Developer Information</string>
+    <string name="developer_name">Muhammad Haziq Aiman Bin Bahari</string>
+    <string name="student_id">Student ID: 2025119751</string>
+    <string name="programme_info">Programme: CDCS251</string>
+    <string name="course_info">Course: Mobile Technology (ICT602)</string>
+    <string name="github_url">https://github.com/haziq/zakat-gold</string>
+    <string name="copyright">© 2026 All rights reserved.</string>
+    <string name="app_icon_desc">App Icon</string>
+</resources>

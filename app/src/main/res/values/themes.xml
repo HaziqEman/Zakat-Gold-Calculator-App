@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ZakatAssigement" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaryGold</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/lightGold</item>
+        <item name="colorOnPrimaryContainer">@color/darkGold</item>
+        <item name="colorSecondary">@color/darkGold</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/darkGold</item>
+    </style>
+    <style name="Theme.ZakatAssigement" parent="Base.Theme.ZakatAssigement" />
+</resources>
