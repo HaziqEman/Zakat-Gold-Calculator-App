@@ -141,6 +141,13 @@
                         app:dividerColor="?attr/colorOutlineVariant" />
 
                     <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_learn_more"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="14sp" />
+
+                    <TextView
                         android:id="@+id/tvGithub"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"

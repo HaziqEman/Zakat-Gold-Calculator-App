@@ -35,7 +35,8 @@
     <string name="student_id">Student ID: 2025119751</string>
     <string name="programme_info">Programme: CDCS251</string>
     <string name="course_info">Course: Mobile Technology (ICT602)</string>
-    <string name="github_url">https://github.com/haziq/zakat-gold</string>
+    <string name="label_learn_more">Learn more here:</string>
+    <string name="github_url">https://github.com/HaziqEman/Zakat-Gold-Calculator-App</string>
     <string name="copyright">© 2026 All rights reserved.</string>
     <string name="app_icon_desc">App Icon</string>
 </resources>
