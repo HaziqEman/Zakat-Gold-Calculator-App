@@ -23,9 +23,9 @@
     <string name="label_nisab_info">Nisab: Keep 85g | Wear 200g</string>
 
     <string name="result_total_value">Total Value: RM %.2f</string>
-    <string name="result_zakat_payable">Zakat Payable: RM %.2f</string>
-    <string name="result_weight_after">Weight After Nisab: %.2f g</string>
-    <string name="result_total_zakat">Total Zakat (2.5%%): RM %.2f</string>
+    <string name="result_zakat_payable">Value Subject to Zakat: RM %.2f</string>
+    <string name="result_weight_after">Weight Exceeding Nisab: %.2f g</string>
+    <string name="result_total_zakat">Total Zakat Payable (2.5%%): RM %.2f</string>
 
     <string name="title_version">Version 1.0</string>
     <string name="app_description">Zakat Gold Calculator is a simple mobile application designed to help users estimate zakat for gold based on Islamic guidelines.\n\nThis app allows users to input gold weight, select the type of gold (keep or wear), and enter the current gold price to calculate the zakat payable accurately.\n\nIt applies the nisab values (85g for keep and 200g for wear) and calculates zakat at 2.5% of the eligible amount.</string>

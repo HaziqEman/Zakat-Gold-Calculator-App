@@ -75,7 +75,7 @@ public class MainActivity extends AppCompatActivity {
             double weightAfter = 0;
             if (type.equals("Keep")) {
                 if (weight >= 85) {
-                    weightAfter = weight;
+                    weightAfter = weight - 85;
                 }
             } else {
                 if (weight > 200) {
